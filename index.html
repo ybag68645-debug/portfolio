@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>포트폴리오</title>
+<script>
+/* ------------------------------------------------------------------
+   여기부터 "내용 끝" 표시까지만 고칩니다.
+   - 따옴표(" ") 안의 글자만 바꿉니다. 따옴표, 쉼표, 괄호는 그대로 둡니다.
+   - 항목을 늘리려면 { ... }, 한 덩어리를 복사해서 바로 아래에 붙입니다.
+   - 항목을 줄이려면 { ... }, 한 덩어리를 통째로 지웁니다.
+   - 고친 뒤 저장하고 브라우저에서 새로고침하면 바로 반영됩니다.
+   - 화면이 하얗게 비면 따옴표나 쉼표가 빠진 곳이 있는지 확인합니다.
+------------------------------------------------------------------ */
+const 내용 = {
+  // 강조색. 비워 두면 시안의 기본 색을 씁니다. 예: "#1f4fd8"
+  강조색: "",
+
+  이름: "박영준",
+  영문이름: "Youngjun Park",
+  직함: "안양대학교 통계데이터사이언스학과",
+  // 한 줄 소개는 짧은 한 문장. 예: "질문에서 시작해, 숫자로 답합니다."
+  한줄소개: "데이터에서 발견하고, 통계로 검증하며, 결과로 설명합니다.",
+  // 분야는 가운뎃점으로 나열. 예: "데이터 분석가 지망 · 수요 예측, 회귀분석 · R, Python, SQL"
+  분야: "데이터 분석 · 통계 분석 · 예측 모델링",
+  소개글: "통계데이터사이언스를 전공하며 데이터 전처리, 통계 분석 및 예측 모델링 역량을 쌓아왔습니다. 판매 데이터 기반 수요예측과 스포츠 경기 데이터 분석 프로젝트를 통해 데이터 속 패턴을 발견하고 주요 영향 요인을 파악하는 경험을 쌓았습니다. 이를 바탕으로 기업의 효율적인 운영과 합리적인 의사결정에 기여하고자 합니다.",
+  // 사진 파일을 이 HTML 파일과 같은 폴더에 두고 파일 이름을 적습니다. 비워 두면 이름 첫 글자가 나옵니다.
+  사진: "wqdqwd.jpg",
+
+  // 프로젝트 수, 수상, 자격증, 전공 학점, 현장실습 중 세 가지. 두 가지만 써도 됩니다.
+  숫자: [
+  { 값: "4건", 설명: "수행 프로젝트" },
+  { 값: "4종", 설명: "통계 분석 도구" },
+  { 값: "ADsP", 설명: "데이터분석 준전문가" }
+],
+
+  
+프로젝트제목: "주요 프로젝트",
+프로젝트: [
+  {
+    제목: "KBL 정관장 경기 데이터 분석 및 승패 예측",
+    구분: "캡스톤디자인",
+    기간: "2026.09 – 2026.12",
+    요약: "경기 승패에 영향을 미치는 주요 요인 분석 및 예측 대시보드 구축",
+    세부: [
+      ["문제", "경기 승패에 영향을 미치는 핵심 요인 파악 및 경기 결과 예측"],
+      ["자료", "KBL 2024-25, 2025-26 시즌 정관장 108경기 데이터"],
+      ["방법", "Python, 데이터 자동 수집, 파생변수 생성, 로지스틱 회귀, 랜덤포레스트, 시간순 교차검증"],
+      ["결과", "교차검증 평균 정확도 로지스틱 회귀 58.3%, 랜덤포레스트 56.0%"],
+      ["내 역할", "데이터 수집 및 전처리, 통계 분석, 예측 모델링, Streamlit 대시보드 구축 및 발표"]
+    ],
+    링크: "https://kbl-insight-anyang.streamlit.app/",
+링크이름: "분석 대시보드 보기"
+  },
+  {
+    제목: "상품 판매 데이터 분석 및 수요예측",
+    구분: "개인 프로젝트",
+    기간: "2026.12 – 진행 중",
+    요약: "상품별 판매 패턴과 수요 변동 요인을 분석하여 재고 및 발주 관리의 의사결정 지원",
+    세부: [
+      ["문제", "상품별 수요 변동 요인 파악 및 판매량 예측"],
+      ["자료", "Kaggle Store Sales 데이터 3,000,888건, 54개 매장"],
+      ["방법", "Python, 탐색적 데이터 분석, 파생변수 생성, 시계열 데이터 분할, 수요예측 모델링"],
+      ["결과", "프로모션 진행 시 평균 판매량 음료 148.83%, 유제품 94.52% 증가 관측"],
+      ["내 역할", "데이터 전처리, 시각화, 판매 패턴 분석 및 수요예측 모델 개발"]
+    ],
+    링크: "",
+    링크이름: "분석 코드 보기"
+  },
+  {
+    제목: "SAS를 활용한 다변량 통계분석",
+    구분: "전공 프로젝트",
+    기간: "2026.10.07 – 2026.12.09",
+    요약: "다변량 통계기법을 활용한 데이터 구조 파악, 차원 축소 및 집단별 특성 분석",
+    세부: [
+      ["문제", "다변량 데이터의 구조와 변수 간 관계를 파악하고 집단별 특성 및 유형 분석"],
+      ["자료", "NBA 30개 구단 경기 기록 및 서울시 25개 자치구 범죄 데이터 등"],
+      ["방법", "SAS, 주성분분석(PCA), 인자분석(FA), 판별분석(DA), 대응분석(CA), 다차원척도법(MDS), 군집분석"],
+      ["결과", "주성분 누적 설명력 70%대 확보, 3개 주요 인자 도출 및 구단별 유형 분류"],
+      ["내 역할", "데이터 전처리, 다변량 통계분석, 결과 시각화 및 통계적 해석"]
+    ],
+    링크: "",
+    링크이름: "분석 보고서 보기"
+  },
+  {
+    제목: "Excel VBA 기반 확률 시뮬레이션 게임 개발",
+    구분: "통계 프로그래밍 기초 기말 프로젝트",
+    기간: "2024.10.14 – 2024.12.18",
+    요약: "확률 이론과 VBA 프로그래밍을 결합한 낚시 게임 및 통계 분석 시스템 개발",
+    세부: [
+      ["목적", "확률분포와 통계적 이론을 실제 프로그램에 적용"],
+      ["자료", "10종의 물고기별 획득 확률 및 가격 데이터"],
+      ["방법", "Excel VBA, 난수 생성, 누적확률 알고리즘, 조건문, 반복문, 예외 처리"],
+      ["결과", "15초 제한시간 기반 게임 구현, 기댓값·분산·표준편차 자동 계산 및 90회 시행 결과 히스토그램 시각화"],
+      ["내 역할", "게임 기획, 확률분포 설계, VBA 코드 작성, 통계 분석 및 결과 시각화"]
+    ],
+    링크: "fishing_game.xlsm",
+링크이름: "VBA 게임 다운로드"
+  },
+
+    {
+      제목: "경진대회 또는 공모전 참가작 제목",
+      구분: "경진대회",
+      기간: "2025.9 – 2025.11",
+      요약: "무엇을 예측하거나 밝히려 했는지 한 줄로 적습니다.",
+      세부: [
+        ["문제", "대회 과제를 적습니다."],
+        ["자료", "출처, 기간, 행과 열의 수를 적습니다."],
+        ["방법", "전처리, 사용한 모형, 평가 지표를 적습니다."],
+        ["결과", "순위나 점수를 적습니다."],
+        ["내 역할", "직접 맡은 일을 적습니다."]
+      ],
+      링크: "",
+      링크이름: "코드 보기"
+    }
+  ],
+
+  역량제목: "분석 도구",
+  역량: [
+    { 이름: "언어", 항목: ["R", "Python", "SQL"] },
+    { 이름: "분석 방법", 항목: ["회귀분석", "분류와 군집화", "시계열 분석"] },
+    { 이름: "도구", 항목: ["Jupyter", "RStudio", "Excel", "Git"] }
+  ],
+
+  이력제목: "학력·수상·활동",
+  이력: [
+    { 기간: "2023.3 – 2027.2", 제목: "통계데이터사이언스학과 학사", 기관: "안양대학교", 설명: "주요 수강 과목을 적습니다." },
+    { 기간: "2026.11", 제목: "수상 이름", 기관: "주최 기관", 설명: "어떤 작품으로 받았는지 적습니다." },
+    { 기간: "2025.3 – 2025.12", 제목: "동아리·대외활동 이름", 기관: "소속", 설명: "맡은 역할을 적습니다." },
+    { 기간: "2025.8", 제목: "자격증 이름", 기관: "발급 기관", 설명: "" }
+  ],
+
+  // 주소가 없는 항목은 { ... }, 한 덩어리를 통째로 지웁니다.
+  연락처: [
+    { 이름: "이메일", 표시: "name@example.com", 주소: "mailto:name@example.com" },
+    { 이름: "GitHub", 표시: "github.com/아이디", 주소: "https://github.com/" }
+  ]
+};
+/* ------------------------------ 내용 끝 ------------------------------ */
+</script>
+<style>
+:root { --accent: #1f4fd8; --bg: #faf7f0; --ink: #1c1b19; --sub: #6b665d; --line: #ddd6c8; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.75; word-break: keep-all;
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; font-size: 16px; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+nav { position: sticky; top: 0; background: rgba(250, 247, 240, .94); border-bottom: 1px solid var(--line); z-index: 5; }
+nav .wrap { display: flex; gap: 22px; padding-top: 12px; padding-bottom: 12px; font-size: 14px; flex-wrap: wrap; }
+nav a { color: var(--sub); }
+nav .me { color: var(--ink); font-weight: 700; margin-right: auto; }
+header { padding: 72px 0 48px; display: flex; gap: 36px; align-items: center; }
+.photo { width: 148px; height: 190px; object-fit: cover; border-radius: 2px; flex: none; }
+.photo-empty { display: flex; align-items: center; justify-content: center; background: var(--accent); color: #fff; font-size: 56px; }
+.serif { font-family: "AppleMyungjo", "Nanum Myeongjo", "Batang", serif; }
+h1 { font-size: 44px; line-height: 1.2; margin: 0; letter-spacing: -.01em; }
+h1 small { display: block; font-size: 16px; color: var(--sub); font-weight: 400; margin-top: 6px; font-family: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+.role { margin: 14px 0 0; color: var(--accent); font-weight: 700; font-size: 15px; }
+.lead { font-size: 22px; line-height: 1.6; margin: 0 0 14px; }
+.field { font-size: 15px; font-weight: 700; margin: 0 0 14px; }
+.intro { color: var(--sub); margin: 0; }
+.stats { display: flex; gap: 0; margin: 40px 0 0; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); }
+.stats div { flex: 1; padding: 18px 0; }
+.stats b { display: block; font-size: 28px; color: var(--accent); }
+.stats span { font-size: 14px; color: var(--sub); }
+section { padding: 56px 0 8px; }
+h2 { font-size: 14px; letter-spacing: .12em; color: var(--sub); margin: 0 0 20px; padding-bottom: 10px; border-bottom: 2px solid var(--ink); font-weight: 700; }
+h2 i { font-style: normal; color: var(--accent); margin-right: 10px; }
+.item { padding: 22px 0; border-bottom: 1px solid var(--line); }
+.item .meta { font-size: 13px; color: var(--sub); display: flex; gap: 12px; }
+.item .meta b { color: var(--accent); }
+.item h3 { font-size: 20px; line-height: 1.45; margin: 6px 0 6px; }
+.item p { margin: 0 0 10px; }
+.detail { display: grid; grid-template-columns: 76px 1fr; gap: 4px 14px; margin: 10px 0; font-size: 14.5px; }
+.detail dt { color: var(--sub); }
+.detail dd { margin: 0; }
+.more { font-size: 14px; font-weight: 700; }
+.group { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.group h3 { margin: 0; font-size: 16px; }
+.group ul { margin: 0; padding: 0; list-style: none; }
+.group li { padding-left: 14px; position: relative; }
+.group li::before { content: ""; position: absolute; left: 0; top: .8em; width: 5px; height: 5px; background: var(--accent); border-radius: 50%; }
+.row { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.row .when { color: var(--sub); font-size: 14px; padding-top: 2px; }
+.row b { display: block; }
+.row span { color: var(--sub); font-size: 14.5px; display: block; }
+.contact { list-style: none; padding: 0; margin: 0; }
+.contact li { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.c-name { color: var(--sub); font-size: 14px; }
+footer { padding: 48px 0 64px; color: var(--sub); font-size: 13px; }
+@media (max-width: 600px) {
+  header { flex-direction: column; align-items: flex-start; padding-top: 40px; }
+  h1 { font-size: 34px; } .lead { font-size: 19px; }
+  .group, .row, .contact li { grid-template-columns: 1fr; gap: 2px; }
+  .stats { flex-wrap: wrap; } .stats div { flex: 1 1 50%; }
+}
+</style>
+</head>
+<body>
+<div id="page"></div>
+<script>
+// 아래는 화면을 그리는 부분입니다. 고치지 않아도 됩니다.
+const 글 = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const 목록 = (a, f) => (a || []).map(f).join("");
+if (내용.강조색) document.documentElement.style.setProperty("--accent", 내용.강조색);
+document.title = 내용.이름 + " 포트폴리오";
+const 사진 = () => 내용.사진
+  ? `<img class="photo" src="${글(내용.사진)}" alt="${글(내용.이름)} 사진">`
+  : `<div class="photo photo-empty">${글((내용.이름 || "").slice(0, 1))}</div>`;
+const 분야 = () => 내용.분야 ? `<p class="field">${글(내용.분야)}</p>` : "";
+const 세부표 = p => (p.세부 && p.세부.length)
+  ? `<dl class="detail">${목록(p.세부, d => `<dt>${글(d[0])}</dt><dd>${글(d[1])}</dd>`)}</dl>` : "";
+const 링크 = p => p.링크
+  ? `<a class="more" href="${글(p.링크)}" target="_blank" rel="noopener">${글(p.링크이름 || "자세히 보기")} ↗</a>` : "";
+const 연락처 = () => 목록(내용.연락처, c =>
+  `<li><span class="c-name">${글(c.이름)}</span><a href="${글(c.주소)}" target="_blank" rel="noopener">${글(c.표시)}</a></li>`);
+document.getElementById("page").innerHTML = `
+<nav><div class="wrap">
+  <a class="me" href="#top">${글(내용.이름)}</a>
+  <a href="#work">${글(내용.프로젝트제목)}</a><a href="#skill">${글(내용.역량제목)}</a>
+  <a href="#record">${글(내용.이력제목)}</a><a href="#contact">연락처</a>
+</div></nav>
+<div class="wrap" id="top">
+  <header>
+    ${사진()}
+    <div>
+      <h1 class="serif">${글(내용.이름)}<small>${글(내용.영문이름)}</small></h1>
+      <p class="role">${글(내용.직함)}</p>
+    </div>
+  </header>
+  <p class="lead serif">${글(내용.한줄소개)}</p>
+  ${분야()}
+  <p class="intro">${글(내용.소개글)}</p>
+  <div class="stats">${목록(내용.숫자, n => `<div><b class="serif">${글(n.값)}</b><span>${글(n.설명)}</span></div>`)}</div>
+
+  <section id="work">
+    <h2><i>01</i>${글(내용.프로젝트제목)}</h2>
+    ${목록(내용.프로젝트, p => `<article class="item">
+      <div class="meta"><b>${글(p.구분)}</b><span>${글(p.기간)}</span></div>
+      <h3 class="serif">${글(p.제목)}</h3>
+      <p>${글(p.요약)}</p>
+      ${세부표(p)}${링크(p)}
+    </article>`)}
+  </section>
+
+  <section id="skill">
+    <h2><i>02</i>${글(내용.역량제목)}</h2>
+    ${목록(내용.역량, g => `<div class="group"><h3>${글(g.이름)}</h3><ul>${목록(g.항목, x => `<li>${글(x)}</li>`)}</ul></div>`)}
+  </section>
+
+  <section id="record">
+    <h2><i>03</i>${글(내용.이력제목)}</h2>
+    ${목록(내용.이력, r => `<div class="row"><div class="when">${글(r.기간)}</div><div><b>${글(r.제목)}</b><span>${글(r.기관)}</span>${r.설명 ? `<span>${글(r.설명)}</span>` : ""}</div></div>`)}
+  </section>
+
+  <section id="contact">
+    <h2><i>04</i>연락처</h2>
+    <ul class="contact">${연락처()}</ul>
+  </section>
+  <footer>${글(내용.이름)} · ${글(내용.영문이름)}</footer>
+</div>`;
+</script>
+</body>
+</html>
